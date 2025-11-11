@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:bfh;DB_CLOSE_DELAY=-1;MODE=MySQL
+    driverClassName: org.h2.Driver
+    username: sa
+    password: ''
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+# Enable H2 console if you want to inspect data
+#  h2:
+#    console:
+#      enabled: true
+#      path: /h2
+
+bfh:
+  baseUrl: "https://bfhldevapigw.healthrx.co.in/hiring"
+  track: "JAVA"
+  candidate:
+    name: "Anand Kumar"
+    regNo: "U25UV23T006063"
+    email: "anandpkumar15@gmail.com"
+  # Option 1: paste your final SQL here (recommended during submission)
+  finalSql: "SELECT 1;"   # Replace with your real final SQL
